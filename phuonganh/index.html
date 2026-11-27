@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIRL'S WORLD - Beautiful Girls Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">GIRL'S <span>WORLD</span></div>
+        <div class="search-box">
+            <input type="text" id="search" placeholder="🔍 Tìm kiếm theo tên: Ngọc Anh, Minh Châu...">
+        </div>
+        <button id="fav-toggle" class="fav-toggle" title="Xem ảnh yêu thích">♥ Yêu thích (<span
+                id="fav-count">0</span>)</button>
+    </header>
+
+    <section class="hero">
+        <h1>BEAUTIFUL GIRLS GALLERY</h1>
+        <p>Bộ sưu tập ảnh chân dung nữ — tự nhiên, tinh tế, nghệ thuật</p>
+    </section>
+
+    <section class="filters">
+        <button class="filter-btn active" data-style="all">Tất cả</button>
+        <button class="filter-btn" data-style="Chân dung">Chân dung</button>
+        <button class="filter-btn" data-style="Thời trang">Thời trang</button>
+        <button class="filter-btn" data-style="Đời thường">Đời thường</button>
+        <button class="filter-btn" data-style="Nghệ thuật">Nghệ thuật</button>
+        <button class="filter-btn" data-style="Hàn Quốc">Hàn Quốc</button>
+    </section>
+
+    <main class="gallery" id="gallery"></main>
+    <p id="empty-msg" class="empty-msg" style="display:none;">Không tìm thấy ảnh nào 😢</p>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lb-close" id="lb-close">✕</button>
+        <button class="lb-nav lb-prev" id="lb-prev">‹</button>
+        <div class="lb-content">
+            <img id="lb-img" src="" alt="">
+            <div class="lb-info">
+                <h2 id="lb-name"></h2>
+                <p id="lb-style"></p>
+                <button class="fav-btn large" id="lb-fav">♥ Thêm vào yêu thích</button>
+            </div>
+        </div>
+        <button class="lb-nav lb-next" id="lb-next">›</button>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <footer>
+        <p>© 2026 GIRL'S WORLD — Made with ♥ for beauty &amp; art</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
